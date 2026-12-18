@@ -1,0 +1,376 @@
+{
+  "getOnlinePlayers": [
+    {
+      "id": 12,
+      "uid": 42,
+      "name": "Nova"
+    },
+    {
+      "id": 25,
+      "uid": null,
+      "name": ""
+    }
+  ],
+  "searchPlayers": [
+    {
+      "id": 42,
+      "login": "Nova",
+      "exp": 12850
+    },
+    {
+      "id": 86,
+      "login": "Novak",
+      "exp": 2350
+    }
+  ],
+  "getPlayer": {
+    "id": 42,
+    "login": "Nova",
+    "exp": 12850,
+    "playedTime": 15784,
+    "lastOnline": "2026-12-10T12:06:44.000Z",
+    "gender": "female",
+    "pg": 320,
+    "premium": "2027-01-17T17:00:00.000Z",
+    "gold": null,
+    "registered": "2025-11-03T08:30:00.000Z",
+    "admin": 0,
+    "achievements": [
+      {
+        "id": 117,
+        "title": "Pierwszy pojazd.",
+        "description": "Zakup pierwszego pojazdu.",
+        "pg": 40,
+        "date": "2026-03-12T10:15:12.000Z",
+        "origin": "system",
+        "kind": "vehicles",
+        "summary": "Kup pierwszy własny pojazd."
+      }
+    ],
+    "organization": [
+      {
+        "org": 7,
+        "name": "Northline",
+        "tag": "NL",
+        "logo": null,
+        "rankName": "Lider"
+      }
+    ],
+    "vehicles": [
+      {
+        "id": 551,
+        "model": 562,
+        "customModel": null,
+        "customPlate": "NOVA",
+        "city": "LS",
+        "mileage": 28450
+      }
+    ],
+    "factions": [
+      {
+        "faction": "SAPD",
+        "rankName": "Posterunkowy"
+      }
+    ],
+    "friends": [
+      {
+        "id": 68,
+        "login": "Blaze",
+        "exp": 9320
+      }
+    ]
+  },
+  "getPlayerPreview": {
+    "id": 42,
+    "login": "Nova",
+    "exp": 12850
+  },
+  "getAvatar": {
+    "error": false,
+    "url": "https://cdn.discordapp.com/embed/avatars/3.png"
+  },
+  "getOrganizations": [
+    {
+      "id": 7,
+      "name": "Northline",
+      "tag": "NL",
+      "hex": "#00A3E0",
+      "logo": null,
+      "reputation": 146,
+      "membersCount": 1
+    }
+  ],
+  "getOrganization": {
+    "id": 7,
+    "name": "Northline",
+    "tag": "NL",
+    "hex": "#00A3E0",
+    "logo": null,
+    "reputation": 146,
+    "leader": 42,
+    "registerDate": "2026-03-02T18:35:10.000Z",
+    "ranks": [
+      {
+        "id": 1,
+        "name": "Członek"
+      },
+      {
+        "id": 2,
+        "name": "Lider"
+      }
+    ],
+    "members": [
+      {
+        "uid": 42,
+        "login": "Nova",
+        "exp": 12850,
+        "rank": 2,
+        "joinDate": "2026-03-02T18:35:10.000Z",
+        "lastOnline": "2026-12-10T12:06:44.000Z",
+        "premium": "2027-01-17T17:00:00.000Z",
+        "gold": null
+      }
+    ]
+  },
+  "getFactions": [
+    {
+      "id": "SAPD",
+      "tag": "SAPD",
+      "name": "San Andreas Police Department",
+      "membersCount": 1
+    },
+    {
+      "id": "PSP",
+      "tag": "PSP",
+      "name": "Państwowa Straż Pożarna",
+      "membersCount": 0
+    },
+    {
+      "id": "SAMC",
+      "tag": "SAMC",
+      "name": "San Andreas Medical Center",
+      "membersCount": 0
+    }
+  ],
+  "getFaction": {
+    "id": "SAPD",
+    "tag": "SAPD",
+    "name": "San Andreas Police Department",
+    "membersCount": 1,
+    "ranks": [
+      {
+        "id": 1,
+        "name": "Kadet"
+      },
+      {
+        "id": 2,
+        "name": "Posterunkowy"
+      }
+    ],
+    "members": [
+      {
+        "uid": 42,
+        "login": "Nova",
+        "exp": 12850,
+        "rank": 2,
+        "joinDate": "2026-03-02T18:35:10.000Z",
+        "lastOnline": "2026-12-10T12:06:44.000Z",
+        "premium": true,
+        "gold": false
+      }
+    ]
+  },
+  "getMarket": [
+    {
+      "id": 551,
+      "model": 562,
+      "customModel": null,
+      "customPlate": "NOVA",
+      "city": "LS",
+      "mileage": 28450,
+      "owner": 42,
+      "ownerLogin": "Nova",
+      "offer": {
+        "price": 95000,
+        "offline": true,
+        "negotiable": true
+      },
+      "color": "16,108,205,20,20,20",
+      "lights": "255,255,255",
+      "tint": 20,
+      "tuning": "1034,1146,1171",
+      "components": null,
+      "tyres": 2,
+      "customRims": "[{\"model\":1082}]",
+      "kf_vt": null,
+      "neon": null,
+      "paintjob": 3,
+      "customPaintjob": null,
+      "variant": [
+        255,
+        255
+      ],
+      "hasStickers": true,
+      "stickerVersion": "8a25ebd40ec63810"
+    }
+  ],
+  "getVehicle": {
+    "id": 551,
+    "model": 562,
+    "customModel": null,
+    "customPlate": "NOVA",
+    "city": "LS",
+    "mileage": 28450,
+    "owner": 42,
+    "ownerLogin": "Nova",
+    "offer": {
+      "price": 95000,
+      "offline": true,
+      "negotiable": true
+    },
+    "color": "16,108,205,20,20,20",
+    "lights": "255,255,255",
+    "tint": 20,
+    "tuning": "1034,1146,1171",
+    "components": null,
+    "tyres": 2,
+    "customRims": "[{\"model\":1082}]",
+    "kf_vt": null,
+    "neon": null,
+    "paintjob": 3,
+    "customPaintjob": null,
+    "variant": [
+      255,
+      255
+    ],
+    "hasStickers": true,
+    "firstOwner": 68,
+    "firstOwnerLogin": "Blaze",
+    "modelOrdinal": 17,
+    "dateCreated": "2026-01-03T19:11:12.000Z",
+    "speedo": 2,
+    "mk1": 1,
+    "mk2": 0,
+    "mk3": 0,
+    "rh": 0,
+    "trs": 1,
+    "abs": 1,
+    "pops": 0,
+    "taxometr": 0,
+    "delivery": 0,
+    "maxfuel": 50
+  },
+  "getVehiclePreview": {
+    "id": 551,
+    "model": 562,
+    "customModel": null,
+    "customPlate": "NOVA",
+    "city": "LS",
+    "mileage": 28450,
+    "owner": 42,
+    "ownerLogin": "Nova",
+    "offer": {
+      "price": 95000,
+      "offline": true,
+      "negotiable": true
+    },
+    "color": "16,108,205,20,20,20",
+    "lights": "255,255,255",
+    "tint": 20,
+    "tuning": "1034,1146,1171",
+    "components": null,
+    "tyres": 2,
+    "customRims": "[{\"model\":1082}]",
+    "kf_vt": null,
+    "neon": null,
+    "paintjob": 3,
+    "customPaintjob": null,
+    "variant": [
+      255,
+      255
+    ],
+    "hasStickers": true,
+    "stickerVersion": "8a25ebd40ec63810"
+  },
+  "getHouses": [
+    {
+      "id": 15,
+      "title": "Apartament w centrum",
+      "pos": "1480.25,-1730.50,13.55",
+      "buisness": null,
+      "owner": 42,
+      "organization": null,
+      "expires": "2027-01-05T16:30:00.000Z",
+      "price": 640,
+      "ownerLogin": "Nova",
+      "organizationName": null
+    }
+  ],
+  "getHouse": {
+    "id": 15,
+    "title": "Apartament w centrum",
+    "pos": "1480.25,-1730.50,13.55",
+    "buisness": null,
+    "owner": 42,
+    "organization": null,
+    "expires": "2027-01-05T16:30:00.000Z",
+    "price": 640
+  },
+  "getGangZones": [
+    {
+      "id": 11,
+      "offsetX": 2,
+      "offsetY": 3,
+      "owner": 18,
+      "tagPos": "1793.1,-1540.5,13.4,90",
+      "lastUpdate": "2026-12-09T15:02:09.000Z",
+      "organizationId": 18,
+      "organizationName": "Midnight Crew",
+      "organizationTag": "MC",
+      "organizationHex": "#9051DE"
+    }
+  ],
+  "getGeneralLeaderboard": {
+    "0": {
+      "id": 42,
+      "login": "Nova",
+      "exp": 12850
+    },
+    "1": {
+      "id": 68,
+      "login": "Blaze",
+      "exp": 9320
+    },
+    "vehicles": [
+      {
+        "id": 68,
+        "login": "Blaze",
+        "vehicle_count": 14
+      }
+    ],
+    "casinoWins": [
+      {
+        "id": 42,
+        "login": "Nova",
+        "wins": 18,
+        "total_tokens": 6400
+      }
+    ]
+  },
+  "getJobLeaderboard": {
+    "pl-job-coach": {
+      "1": {
+        "uid": 42,
+        "login": "Nova",
+        "total_money": 246350,
+        "points": 41
+      },
+      "2": {
+        "uid": 68,
+        "login": "Blaze",
+        "total_money": 102100,
+        "points": 19
+      }
+    }
+  }
+}

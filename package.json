@@ -1,0 +1,30 @@
+{
+  "name": "@pylife-rpg/api",
+  "version": "1.0.0",
+  "description": "Typed Node.js client for the Play Your Life API",
+  "homepage": "https://docs.pylife-rpg.pl/nodejs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PYLIFE-V2/node-pylife.git"
+  },
+  "engines": { "node": ">=20" },
+  "type": "commonjs",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist/*.js", "dist/*.d.ts"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
