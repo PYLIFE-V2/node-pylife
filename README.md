@@ -1,13 +1,21 @@
 # Play Your Life API for Node.js
 
-`@pylife-rpg/api` is a dependency-free Node.js 20+ client for Play Your Life. It supports ESM, CommonJS and TypeScript. [Browse the documentation](https://docs.pylife-rpg.pl/nodejs).
+[![npm version](https://img.shields.io/npm/v/@pylife/api.svg?logo=npm)](https://www.npmjs.com/package/@pylife/api)
+
+[`@pylife/api`](https://www.npmjs.com/package/@pylife/api) is a dependency-free client for the Play Your Life API. It supports Node.js 20+, ESM, CommonJS and TypeScript. [Browse the documentation](https://docs.pylife-rpg.pl/nodejs).
 
 ## Installation
 
-Download `pylife-rpg-api-1.0.0.tgz` and place the archive in the project directory. Install from the local file.
+Install the SDK from npm in your Node.js project.
 
 ```sh
-npm install ./pylife-rpg-api-1.0.0.tgz
+npm install @pylife/api
+```
+
+For an offline installation, download [the release archive](https://docs.pylife-rpg.pl/downloads/pylife-api-1.0.0.tgz) and run the following command in its directory.
+
+```sh
+npm install ./pylife-api-1.0.0.tgz
 ```
 
 ## Example
@@ -15,7 +23,7 @@ npm install ./pylife-rpg-api-1.0.0.tgz
 Save this as `players.mjs` and run `node players.mjs`.
 
 ```js
-import { PylifeClient, PylifeRateLimitError, PylifeOnlineUnavailableError } from '@pylife-rpg/api';
+import { PylifeClient, PylifeRateLimitError, PylifeOnlineUnavailableError } from '@pylife/api';
 
 const api = new PylifeClient({ timeoutMs: 10000 });
 try {
@@ -38,11 +46,11 @@ try {
 }
 ```
 
-For CommonJS, use `const { PylifeClient } = require('@pylife-rpg/api')`.
+For CommonJS, use `const { PylifeClient } = require('@pylife/api')`.
 All methods return promises and accept a final optional `{ signal }` for cancellation.
 
 ```ts
-import { PylifeClient, type MarketListing } from '@pylife-rpg/api';
+import { PylifeClient, type MarketListing } from '@pylife/api';
 
 const api = new PylifeClient();
 export function offers(signal: AbortSignal): Promise<MarketListing[]> {
@@ -83,7 +91,7 @@ Create a key in the [developer portal](https://docs.pylife-rpg.pl/panel) with th
 The following example uses `overview:read`. The client adds the Bearer prefix.
 
 ```js
-import { PylifeClient } from '@pylife-rpg/api';
+import { PylifeClient } from '@pylife/api';
 
 const api = new PylifeClient({ apiKey: process.env.PYLIFE_API_KEY });
 const owner = await api.getMe();

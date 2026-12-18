@@ -5,7 +5,7 @@ import { createRequire } from 'node:module';
 import test from 'node:test';
 import {
   PylifeClient, PylifeAPIError, PylifeOnlineUnavailableError, PylifeRateLimitError, PylifeTimeoutError,
-} from '@pylife-rpg/api';
+} from '@pylife/api';
 
 const apiKey = 'pyl_' + '_-A' + 'z'.repeat(40);
 
@@ -25,7 +25,7 @@ function send(res, status, data, extra = {}) {
 }
 
 test('ESM and CommonJS expose the same constructors', () => {
-  const cjs = createRequire(import.meta.url)('@pylife-rpg/api');
+  const cjs = createRequire(import.meta.url)('@pylife/api');
   assert.equal(cjs.PylifeClient, PylifeClient);
   assert.equal(cjs.PylifeRateLimitError, PylifeRateLimitError);
 });
